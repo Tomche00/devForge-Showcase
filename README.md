@@ -4,7 +4,7 @@
 
 ![DevForge Preview](docs/screenshots/preview.png)
 
-🔗 **Live:** [dev-team-spotlight.lovable.app](https://dev-team-spotlight.lovable.app)
+🔗 **Live:** [devForge Showcase](https://devforge.mk)
 
 ---
 
